@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Blox Claim</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            overflow: hidden;
+            background: linear-gradient(135deg, #0a1f44, #1e4ed8);
+        }
+
+        .wave {
+            position: absolute;
+            width: 200%;
+            height: 200%;
+            top: -50%;
+            left: -50%;
+            background: radial-gradient(circle at 30% 30%, #3b82f6, transparent 40%),
+                        radial-gradient(circle at 70% 60%, #60a5fa, transparent 40%),
+                        radial-gradient(circle at 50% 80%, #ffffff33, transparent 40%);
+            animation: moveWave 12s linear infinite;
+        }
+
+        @keyframes moveWave {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .title {
+            position: absolute;
+            top: 10%;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: 60px;
+            font-weight: bold;
+            text-shadow: 0 0 20px rgba(255,255,255,0.5);
+            letter-spacing: 2px;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 10px #fff, 0 0 20px #3b82f6;
+            }
+            to {
+                text-shadow: 0 0 20px #fff, 0 0 40px #60a5fa;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="wave"></div>
+
+<div class="title">Blox Claim</div>
+
+<script>
+window.__lc = { license: 19589973 };
+(function(n,t,c){
+    function i(n){return e._h?e._h.apply(null,n):e._q.push(n)}
+    var e={_q:[],_h:null,_v:"2.0",
+    on:function(){i(["on",c.call(arguments)])},
+    once:function(){i(["once",c.call(arguments)])},
+    off:function(){i(["off",c.call(arguments)])},
+    get:function(){if(!e._h)throw new Error();return i(["get",c.call(arguments)])},
+    call:function(){i(["call",c.call(arguments)])},
+    init:function(){
+        var s=t.createElement("script");
+        s.async=true;
+        s.src="https://cdn.livechatinc.com/tracking.js";
+        t.head.appendChild(s);
+    }};
+    e.init();
+    n.LiveChatWidget=n.LiveChatWidget||e;
+})(window,document,[].slice);
+</script>
+
+</body>
+</html>
